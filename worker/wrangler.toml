@@ -1,0 +1,12 @@
+name = "api"
+main = "src/index.js"
+compatibility_date = "2025-05-08"
+
+[[kv_namespaces]]
+binding = "STATIC_SITES"
+id = "21fc0d56d70e405588e1552c93526f53"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "api-db"
+database_id = "c605e26d-0f72-4c77-9970-0c712c18cd4f"
